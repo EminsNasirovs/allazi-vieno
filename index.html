@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="lv" class="js">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Allaži vieno! — Allažu pagasta biedrība un iedzīvotāju padome</title>
+<meta name="description" content="Biedrība „Allaži Vieno!“ un Allažu pagasta iedzīvotāju padome. Simtgade 2026, Gravas taka, līdzdalības budžets un atklātās padomes sēdes Siguldas novadā." />
+<meta name="theme-color" content="#F7F4ED" />
+<meta property="og:title" content="Allaži vieno!" />
+<meta property="og:description" content="Pagātne, kas iedvesmo. Nākotne, kas vieno. Allažu pagasta biedrība un iedzīvotāju padome." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="lv_LV" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- Newsreader (virsraksti — arhīva, laikraksta noskaņa simtgadei) + Inter (teksts, UI).
+     Abiem ir latin-ext, tāpēc garumzīmes un mīkstinājumi netiek kropļoti. -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Biedrība „Allaži Vieno!“",
+  "alternateName": "Allaži vieno",
+  "taxID": "40008337004",
+  "foundingDate": "2024-05-28",
+  "email": "allazu.padome@sigulda.lv",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "„Raskalns“",
+    "addressLocality": "Allažu pagasts",
+    "addressRegion": "Siguldas novads",
+    "postalCode": "LV-2154",
+    "addressCountry": "LV"
+  },
+  "areaServed": "Allažu pagasts, Siguldas novads",
+  "knowsLanguage": ["lv"]
+}
+</script>
+
+<script>
+  setTimeout(function () {
+    if (!window.__animReady) document.documentElement.classList.add('no-anim');
+  }, 3000);
+  try {
+    var a = JSON.parse(localStorage.getItem('av-a11y') || '{}');
+    if (a.fs) document.documentElement.style.setProperty('--fscale', a.fs);
+    if (a.contrast) document.documentElement.dataset.contrast = a.contrast;
+    if (a.motion) document.documentElement.dataset.motion = a.motion;
+  } catch (e) {}
+</script>
+
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   Biedrība „Allaži Vieno!“ — Allažu pagasts, Siguldas novads
+   Dizaina marķieri: viņu pašu indigo (#404CA4) uz silta papīra,
+   meža zaļš dabas pavedienam (Gravas taka) un misiņa tonis
+   simtgadei (Anno 1926). Nekādu stoka smaidu — grafika ir zīmēta:
+   kontūrlīnijas un trīs 1926. gada ēkas, ko savieno viena līnija.
+   Pieejamības panelis ir obligāts — pagastā lasa arī seniori.
+   ═══════════════════════════════════════════════════════════════ */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --paper:#F7F4ED;
+  --paper-2:#FFFFFF;
+  --paper-3:#EFEADF;
+  --ink:#1B2145;
+  --indigo:#404CA4;
+  --indigo-2:#5D69C4;
+  --moss:#3F6B4C;
+  --brass:#9C6E28;
+  --mute:#5C6280;
+  --line:rgba(27,33,69,.14);
+  --line-2:rgba(27,33,69,.26);
+  --r:14px;
+  --r-s:9px;
+  --nav:70px;
+  --bar:38px;
+  --pad:clamp(1.15rem,4.5vw,3.5rem);
+  --wrap:1200px;
+  --fscale:1;
+}
+
+html{font-size:calc(100% * var(--fscale,1));scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+
+body{
+  background:var(--paper);color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  font-size:1.02rem;line-height:1.68;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+/* ── augsta kontrasta režīms ─────────────────────────────── */
+html[data-contrast="high"]{
+  --paper:#FFFFFF;
+  --paper-2:#FFFFFF;
+  --paper-3:#FFFFFF;
+  --ink:#000000;
+  --indigo:#1F2A78;
+  --indigo-2:#1F2A78;
+  --moss:#14401F;
+  --brass:#5E3B04;
+  --mute:#000000;
+  --line:rgba(0,0,0,.55);
+  --line-2:rgba(0,0,0,.82);
+}
+html[data-contrast="high"] .card,
+html[data-contrast="high"] .tile,
+html[data-contrast="high"] .panel,
+html[data-contrast="high"] .who__c,
+html[data-contrast="high"] .stat{border-width:2px}
+html[data-contrast="high"] .grain,
+html[data-contrast="high"] .art__contours{display:none}
+html[data-contrast="high"] .foot{background:#000;color:#fff}
+html[data-contrast="high"] .foot a,
+html[data-contrast="high"] .foot h3,
+html[data-contrast="high"] .foot .foot__lb{color:#fff}
+html[data-contrast="high"] .topbar{background:#000;color:#fff}
+html[data-contrast="high"] .topbar b,
+html[data-contrast="high"] .topbar a{color:#fff}
+
+/* ── kustība izslēgta ────────────────────────────────────── */
+html[data-motion="off"] *,
+html[data-motion="off"] *::before,
+html[data-motion="off"] *::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+html[data-motion="off"] [data-rv]{opacity:1 !important;transform:none !important}
+html.no-anim [data-rv]{opacity:1 !important;transform:none !important}
+html:not(.js) [data-rv]{opacity:1 !important;transform:none !important}
+
+/* ── tipogrāfija ─────────────────────────────────────────── */
+h1,h2,h3,h4{font-family:'Newsreader',Georgia,serif;font-weight:500;line-height:1.15;letter-spacing:-.012em}
+h1{font-size:clamp(2.45rem,6.2vw,4.5rem);line-height:1.06}
+h2{font-size:clamp(1.92rem,3.9vw,3rem)}
+h3{font-size:clamp(1.16rem,1.9vw,1.4rem);line-height:1.26}
+h4{font-size:1.05rem}
+p{max-width:66ch}
+em{font-style:italic;color:var(--indigo)}
+a{color:var(--indigo)}
+strong{font-weight:600}
+
+.eyebrow{
+  font-size:.72rem;font-weight:600;letter-spacing:.19em;text-transform:uppercase;
+  color:var(--indigo);display:inline-flex;align-items:center;gap:.6rem
+}
+.eyebrow::before{content:"";width:1.9rem;height:1px;background:currentColor;flex:none}
+.eyebrow--moss{color:var(--moss)}
+.eyebrow--brass{color:var(--brass)}
+.lead{font-size:clamp(1.05rem,1.55vw,1.22rem);color:var(--mute);line-height:1.63}
+
+.wrap{width:min(var(--wrap),100% - var(--pad) * 2);margin-inline:auto}
+section{padding-block:clamp(3.6rem,8vw,7rem);position:relative}
+.sec__head{max-width:62ch;margin-bottom:clamp(2rem,4vw,3.2rem)}
+.sec__head h2{margin:.85rem 0 1rem}
+
+.grain{
+  position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.45;
+  background-image:radial-gradient(rgba(27,33,69,.06) 1px,transparent 1px);
+  background-size:3px 3px;mix-blend-mode:multiply
+}
+
+/* ── augšējā josla ───────────────────────────────────────── */
+.topbar{
+  position:fixed;top:0;left:0;right:0;z-index:120;height:var(--bar);
+  background:var(--ink);color:#F1EFE7;display:flex;align-items:center;
+  font-size:.76rem;letter-spacing:.05em
+}
+.topbar__in{display:flex;align-items:center;justify-content:center;gap:.8rem;width:100%;text-align:center;flex-wrap:nowrap;overflow:hidden}
+.topbar b{font-weight:600;color:#E5C795;letter-spacing:.16em;text-transform:uppercase;font-size:.68rem;white-space:nowrap}
+.topbar a{color:#F1EFE7;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media (max-width:700px){ .topbar .hide-s{display:none} }
+
+/* ── navigācija ──────────────────────────────────────────── */
+.nav{
+  position:fixed;top:var(--bar);left:0;right:0;z-index:110;height:var(--nav);
+  background:rgba(247,244,237,.9);backdrop-filter:blur(11px);
+  border-bottom:1px solid transparent;transition:border-color .3s,background .3s
+}
+.nav.scrolled{border-bottom-color:var(--line);background:rgba(247,244,237,.97)}
+html[data-contrast="high"] .nav{background:#fff}
+.nav__in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:100%}
+
+.brand{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);flex:none}
+.brand svg{width:32px;height:32px;flex:none}
+.brand__t{font-family:'Newsreader',Georgia,serif;font-size:1.3rem;font-weight:600;letter-spacing:-.015em;line-height:1;white-space:nowrap}
+.brand__t i{font-style:normal;color:var(--indigo)}
+
+.nav__links{display:flex;gap:1.5rem;align-items:center}
+.nav__links a{
+  text-decoration:none;color:var(--ink);font-size:.86rem;font-weight:500;
+  position:relative;padding-block:.3rem;white-space:nowrap
+}
+.nav__links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1.5px;background:var(--indigo);transition:right .32s ease}
+.nav__links a:hover::after{right:0}
+.nav.compact .nav__links{display:none}
+@media (max-width:1080px){ .nav__links{display:none} }
+
+.nav__right{display:flex;align-items:center;gap:.55rem;flex:none}
+
+.a11ybtn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:1px solid var(--line-2);background:transparent;color:var(--ink);border-radius:999px;
+  padding:.44rem .8rem;font-size:.72rem;font-weight:600;font-family:inherit;
+  text-transform:uppercase;letter-spacing:.1em;transition:border-color .3s,color .3s
+}
+.a11ybtn:hover{border-color:var(--indigo);color:var(--indigo)}
+.a11ybtn svg{width:16px;height:16px;fill:none;stroke:var(--indigo);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:720px){ .a11ybtn__lb{display:none} }
+
+.menubtn{
+  display:none;align-items:center;justify-content:center;cursor:pointer;
+  width:2.6rem;height:2.6rem;border:1px solid var(--line-2);border-radius:var(--r-s);
+  background:transparent;transition:border-color .3s
+}
+.menubtn:hover{border-color:var(--indigo)}
+.menubtn svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.menubtn .x{display:none}
+.menubtn[aria-expanded="true"] .b{display:none}
+.menubtn[aria-expanded="true"] .x{display:block}
+.nav.compact .menubtn{display:inline-flex}
+@media (max-width:1080px){ .menubtn{display:inline-flex} }
+@media (max-width:540px){ .nav__right > .btn{display:none} }
+
+.mobmenu{
+  position:fixed;top:calc(var(--bar) + var(--nav));left:0;right:0;z-index:105;
+  background:var(--paper-2);border-bottom:1px solid var(--line);display:none;
+  padding:.6rem 0 1.4rem;max-height:calc(100vh - var(--bar) - var(--nav));overflow-y:auto
+}
+.mobmenu.open{display:block}
+.mobmenu a{display:block;text-decoration:none;color:var(--ink);font-weight:500;font-size:1rem;padding:.9rem .2rem;border-bottom:1px solid var(--line)}
+.mobmenu a:last-of-type{border-bottom:0}
+.mobmenu .btn{width:100%;margin-top:1rem}
+
+/* ── pieejamības panelis ─────────────────────────────────── */
+.a11y{
+  position:fixed;top:calc(var(--bar) + var(--nav) + 6px);right:1.2rem;z-index:130;
+  width:min(336px,calc(100vw - 2rem));background:var(--paper-2);
+  border:1px solid var(--indigo);border-radius:var(--r);
+  box-shadow:0 26px 60px -28px rgba(27,33,69,.45);padding:1.3rem;display:none
+}
+.a11y.open{display:block}
+.a11y h3{font-size:1.12rem;margin-bottom:.25rem}
+.a11y__s{font-size:.84rem;color:var(--mute);margin-bottom:1.1rem}
+.a11y__g{margin-bottom:1.05rem}
+.a11y__lb{font-size:.67rem;letter-spacing:.16em;text-transform:uppercase;color:var(--indigo);font-weight:700;margin-bottom:.48rem;display:block}
+.a11y__row{display:flex;gap:.4rem}
+.a11y__row button{
+  flex:1;cursor:pointer;border:1px solid var(--line-2);background:transparent;
+  color:var(--ink);font-family:inherit;border-radius:var(--r-s);padding:.6rem .3rem;
+  font-weight:600;font-size:.85rem;transition:background .25s,border-color .25s,color .25s
+}
+.a11y__row button:hover{border-color:var(--indigo)}
+.a11y__row button[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.a11y__row button.s1{font-size:.82rem}
+.a11y__row button.s2{font-size:.96rem}
+.a11y__row button.s3{font-size:1.13rem}
+.a11y__reset{width:100%;cursor:pointer;border:0;background:none;color:var(--mute);font-family:inherit;font-size:.8rem;text-decoration:underline;padding:.45rem 0 0}
+
+/* ── pogas ───────────────────────────────────────────────── */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;cursor:pointer;
+  padding:.88rem 1.55rem;border-radius:999px;border:1.5px solid transparent;font-family:inherit;
+  font-size:.87rem;font-weight:600;text-decoration:none;letter-spacing:.01em;
+  transition:background .28s,color .28s,border-color .28s
+}
+.btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn--pri{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.btn--pri:hover{background:var(--ink);border-color:var(--ink)}
+.btn--gh{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn--gh:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn--sm{padding:.55rem 1.1rem;font-size:.8rem}
+.btn--wide{width:100%}
+:focus-visible{outline:2.5px solid var(--indigo);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;z-index:200;background:var(--indigo);color:#fff;padding:.7rem 1.1rem;border-radius:var(--r-s)}
+
+/* ── hero ────────────────────────────────────────────────── */
+.hero{padding-top:calc(var(--bar) + var(--nav) + clamp(2.6rem,6vw,5rem));padding-bottom:0;position:relative;z-index:2}
+.hero__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,4rem);align-items:center}
+@media (max-width:920px){ .hero__grid{grid-template-columns:1fr;gap:2.4rem} }
+.hero h1{margin:1.1rem 0 1.4rem}
+.hero h1 em{display:block}
+.hero .lead{max-width:52ch}
+.hero__cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:2rem}
+
+.art{width:100%;height:auto;display:block;overflow:visible}
+.art__contours path{fill:none;stroke:var(--moss);stroke-width:1.1;opacity:.32}
+.art__ground{stroke:var(--line-2);stroke-width:1.4;fill:none}
+.art__b{fill:var(--ink)}
+.art__b--i{fill:var(--indigo)}
+.art__thread{fill:none;stroke:var(--brass);stroke-width:2;stroke-linecap:round}
+.art__dot{fill:var(--brass)}
+.art__yr{font-family:'Newsreader',Georgia,serif;font-size:34px;font-weight:400;fill:var(--brass);letter-spacing:.16em}
+.art__cap{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;fill:var(--mute);letter-spacing:.14em;text-transform:uppercase}
+
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(3rem,6vw,5rem);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)
+}
+@media (max-width:760px){ .stats{grid-template-columns:repeat(2,1fr)} }
+.stat{padding:1.5rem 1.2rem 1.5rem 0;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+@media (max-width:760px){
+  .stat{padding-right:1rem}
+  .stat:nth-child(2n){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+.stat b{display:block;font-family:'Newsreader',Georgia,serif;font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:400;color:var(--indigo);line-height:1.05;letter-spacing:-.02em}
+.stat span{display:block;font-size:.83rem;color:var(--mute);margin-top:.45rem;line-height:1.45}
+
+/* ── kas mēs esam ────────────────────────────────────────── */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+@media (max-width:860px){ .who{grid-template-columns:1fr} }
+.who__c{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.5rem,3vw,2.3rem);position:relative;overflow:hidden}
+.who__c::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--indigo)}
+.who__c--p::before{background:var(--moss)}
+.who__c h3{margin:.9rem 0 .75rem}
+.who__c p{font-size:.97rem;color:var(--mute)}
+.who__meta{list-style:none;margin-top:1.3rem;padding-top:1.2rem;border-top:1px solid var(--line);display:grid;gap:.55rem}
+.who__meta li{display:flex;gap:.75rem;font-size:.88rem;line-height:1.5}
+.who__meta b{flex:none;width:8.5rem;color:var(--mute);font-weight:500}
+.who__note{margin-top:1.4rem;font-size:.95rem;color:var(--mute);max-width:70ch}
+
+/* ── mērķi ───────────────────────────────────────────────── */
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.goal{background:var(--paper);padding:1.6rem 1.5rem}
+.goal b{display:block;font-family:'Newsreader',Georgia,serif;font-size:1.05rem;font-weight:600;margin-bottom:.4rem}
+.goal span{font-size:.9rem;color:var(--mute);line-height:1.55}
+.goal i{font-style:normal;display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--indigo);font-weight:700;margin-bottom:.7rem}
+
+/* ── simtgade ────────────────────────────────────────────── */
+.cent{background:var(--ink);color:#F1EFE7;position:relative;overflow:hidden}
+.cent h2,.cent h3{color:#fff}
+.cent .lead{color:rgba(241,239,231,.72)}
+.cent .eyebrow{color:#E5C795}
+.cent__anno{
+  position:absolute;top:clamp(1rem,4vw,3rem);right:clamp(-1rem,1vw,2rem);
+  font-family:'Newsreader',Georgia,serif;font-size:clamp(6rem,17vw,15rem);line-height:.8;
+  color:rgba(229,199,149,.09);pointer-events:none;user-select:none;letter-spacing:-.03em
+}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;position:relative;z-index:2}
+@media (max-width:860px){ .tl{grid-template-columns:1fr} }
+.tl__c{border-top:2px solid rgba(229,199,149,.4);padding-top:1.3rem}
+.tl__yr{font-family:'Newsreader',Georgia,serif;font-size:1.9rem;color:#E5C795;line-height:1;margin-bottom:.8rem}
+.tl__c h3{font-size:1.1rem;margin-bottom:.7rem}
+.tl__c ul{list-style:none;display:grid;gap:.6rem}
+.tl__c li{font-size:.92rem;color:rgba(241,239,231,.78);line-height:1.5;padding-left:1.1rem;position:relative}
+.tl__c li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:#E5C795}
+html[data-contrast="high"] .cent{background:#000}
+html[data-contrast="high"] .cent__anno{display:none}
+
+/* ── projekti ────────────────────────────────────────────── */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.card{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(1.4rem,2.6vw,2rem);display:flex;flex-direction:column;
+  transition:border-color .3s,transform .3s
+}
+.card:hover{border-color:var(--line-2)}
+.card__tag{
+  display:inline-flex;align-self:flex-start;font-size:.67rem;font-weight:700;letter-spacing:.15em;
+  text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem
+}
+.card__tag--done{background:rgba(63,107,76,.11);color:var(--moss)}
+.card__tag--go{background:rgba(64,76,164,.11);color:var(--indigo)}
+.card__tag--yr{background:rgba(156,110,40,.13);color:var(--brass)}
+.card h3{margin-bottom:.7rem}
+.card p{font-size:.95rem;color:var(--mute);flex:1}
+.card__facts{list-style:none;margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid var(--line);display:grid;gap:.5rem}
+.card__facts li{display:flex;justify-content:space-between;gap:1rem;font-size:.86rem}
+.card__facts li span{color:var(--mute)}
+.card__facts li b{font-weight:600;text-align:right}
+
+/* ── padome ──────────────────────────────────────────────── */
+.council{display:grid;grid-template-columns:1fr .82fr;gap:clamp(1.5rem,3vw,3rem);align-items:start}
+@media (max-width:940px){ .council{grid-template-columns:1fr} }
+.people{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+.people li{display:flex;align-items:baseline;gap:1rem;padding:1.05rem .2rem;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.people b{font-family:'Newsreader',Georgia,serif;font-size:1.24rem;font-weight:500;flex:1;min-width:11rem}
+.people span{font-size:.82rem;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.people li:first-child span{color:var(--indigo);font-weight:700}
+
+.panel{background:var(--paper-3);border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.5rem,3vw,2.1rem)}
+.panel h3{margin:.8rem 0 .9rem}
+.panel ul{list-style:none;display:grid;gap:.85rem;margin:1.2rem 0}
+.panel ul li{font-size:.92rem;line-height:1.55;padding-left:1.15rem;position:relative;color:var(--mute)}
+.panel ul li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--indigo)}
+.panel ul li b{color:var(--ink);font-weight:600}
+.panel__when{display:grid;gap:.3rem;padding:1rem 0;margin-bottom:.4rem;border-block:1px solid var(--line)}
+.panel__when div{display:flex;gap:.8rem;font-size:.92rem}
+.panel__when b{color:var(--mute);font-weight:500;width:4.2rem;flex:none}
+
+/* ── prioritātes ─────────────────────────────────────────── */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.tile{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:1.5rem 1.4rem}
+.tile svg{width:26px;height:26px;fill:none;stroke:var(--indigo);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:1rem}
+.tile b{display:block;font-family:'Newsreader',Georgia,serif;font-size:1.1rem;font-weight:600;margin-bottom:.4rem}
+.tile span{font-size:.89rem;color:var(--mute);line-height:1.55}
+
+/* ── iesaisties ──────────────────────────────────────────── */
+.join{background:var(--paper-3);border-block:1px solid var(--line)}
+.join__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-bottom:2.4rem}
+.join__c{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem 1.5rem}
+.join__c b{display:block;font-family:'Newsreader',Georgia,serif;font-size:1.15rem;font-weight:600;margin-bottom:.5rem}
+.join__c p{font-size:.91rem;color:var(--mute)}
+.groups{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.groups span{font-size:.78rem;font-weight:600;padding:.35rem .8rem;border-radius:999px;border:1px solid var(--line-2);color:var(--mute)}
+
+.give{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.6rem,3.2vw,2.6rem)}
+@media (max-width:800px){ .give{grid-template-columns:1fr} }
+.give h3{margin-bottom:.7rem}
+.give p{font-size:.95rem;color:var(--mute)}
+.give__box{background:var(--paper-3);border:1px solid var(--line);border-radius:var(--r-s);padding:1.3rem}
+.give__box div{display:grid;gap:.15rem;margin-bottom:.9rem}
+.give__box div:last-child{margin-bottom:0}
+.give__box b{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.give__box code{font-family:'Inter',monospace;font-size:.95rem;font-weight:600;letter-spacing:.02em;word-break:break-all}
+
+/* ── paldies ─────────────────────────────────────────────── */
+.thanks{display:flex;flex-wrap:wrap;gap:.65rem}
+.thanks span{
+  font-size:.88rem;padding:.6rem 1.1rem;border:1px solid var(--line);border-radius:999px;
+  background:var(--paper-2);color:var(--mute)
+}
+.thanks span b{color:var(--ink);font-weight:600}
+
+/* ── kontakti ────────────────────────────────────────────── */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,3rem)}
+@media (max-width:860px){ .contact{grid-template-columns:1fr} }
+.cinfo{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+.cinfo li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:1rem .2rem;border-bottom:1px solid var(--line);font-size:.94rem;align-items:baseline}
+@media (max-width:520px){ .cinfo li{grid-template-columns:1fr;gap:.2rem} }
+.cinfo b{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.cinfo a{text-decoration:none;border-bottom:1px solid var(--line-2)}
+.cinfo a:hover{border-bottom-color:var(--indigo)}
+
+/* ── kājene ──────────────────────────────────────────────── */
+.foot{background:var(--ink);color:rgba(241,239,231,.7);padding-block:clamp(2.6rem,5vw,4rem) 2rem;position:relative;z-index:2}
+.foot__top{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;padding-bottom:2.2rem;border-bottom:1px solid rgba(241,239,231,.15)}
+.foot h3{color:#fff;font-size:1.5rem;margin-bottom:.5rem}
+.foot__lb{color:#E5C795;font-size:.72rem;letter-spacing:.17em;text-transform:uppercase;font-weight:700}
+.foot a{color:#F1EFE7}
+.foot__nav{display:flex;gap:1.3rem;flex-wrap:wrap;font-size:.88rem}
+.foot__nav a{text-decoration:none;opacity:.8}
+.foot__nav a:hover{opacity:1}
+.foot__bot{display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;padding-top:1.6rem;font-size:.8rem}
+.foot__demo{
+  margin-top:1.8rem;padding:1rem 1.2rem;border:1px dashed rgba(229,199,149,.42);border-radius:var(--r-s);
+  font-size:.83rem;color:rgba(241,239,231,.78);max-width:74ch
+}
+.foot__demo b{color:#E5C795}
+</style>
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Pāriet uz saturu</a>
+
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <b>Anno 1926</b>
+    <span>Allažiem simtgade — svinam visu 2026. gadu.</span>
+    <a href="#simtgade" class="hide-s">Programma</a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="Allaži vieno — sākums">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M4 22 L11 9 L18 22" fill="none" stroke="#404CA4" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M14 22 L21 9 L28 22" fill="none" stroke="#1B2145" stroke-width="2.2" stroke-linejoin="round"/>
+        <path d="M2 26 H30" stroke="#9C6E28" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand__t">Allaži <i>vieno!</i></span>
+    </a>
+
+    <nav class="nav__links" aria-label="Galvenā izvēlne">
+      <a href="#par-mums">Par mums</a>
+      <a href="#simtgade">Simtgade</a>
+      <a href="#projekti">Projekti</a>
+      <a href="#padome">Padome</a>
+      <a href="#prioritates">Prioritātes</a>
+      <a href="#iesaisties">Iesaisties</a>
+      <a href="#kontakti">Kontakti</a>
+    </nav>
+
+    <div class="nav__right">
+      <button class="a11ybtn" id="a11yBtn" type="button" aria-expanded="false" aria-controls="a11y">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="3.4" r="1.9"/><path d="M3 7h14M10 7v5M10 12l-3.5 5.5M10 12l3.5 5.5"/></svg>
+        <span class="a11ybtn__lb">Pieejamība</span>
+      </button>
+      <a class="btn btn--pri btn--sm" href="#iesaisties">Iesaisties</a>
+      <button class="menubtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobmenu" aria-label="Izvēlne">
+        <svg class="b" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
+        <svg class="x" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobmenu" id="mobmenu" aria-label="Izvēlne">
+  <div class="wrap">
+    <a href="#par-mums">Par mums</a>
+    <a href="#simtgade">Simtgade 2026</a>
+    <a href="#projekti">Projekti</a>
+    <a href="#padome">Iedzīvotāju padome</a>
+    <a href="#prioritates">Prioritātes</a>
+    <a href="#iesaisties">Iesaisties</a>
+    <a href="#kontakti">Kontakti</a>
+    <a class="btn btn--pri" href="#iesaisties">Iesaisties</a>
+  </div>
+</nav>
+
+<div class="a11y" id="a11y" role="dialog" aria-modal="false" aria-labelledby="a11yH">
+  <h3 id="a11yH">Pieejamība</h3>
+  <p class="a11y__s">Izvēle saglabājas šajā pārlūkā.</p>
+  <div class="a11y__g">
+    <span class="a11y__lb">Burtu lielums</span>
+    <div class="a11y__row" id="fsRow">
+      <button type="button" class="s1" data-fs="1" aria-pressed="true">A</button>
+      <button type="button" class="s2" data-fs="1.15" aria-pressed="false">A</button>
+      <button type="button" class="s3" data-fs="1.32" aria-pressed="false">A</button>
+    </div>
+  </div>
+  <div class="a11y__g">
+    <span class="a11y__lb">Kontrasts</span>
+    <div class="a11y__row" id="ctRow">
+      <button type="button" data-ct="" aria-pressed="true">Parasts</button>
+      <button type="button" data-ct="high" aria-pressed="false">Augsts</button>
+    </div>
+  </div>
+  <div class="a11y__g">
+    <span class="a11y__lb">Kustība</span>
+    <div class="a11y__row" id="moRow">
+      <button type="button" data-mo="" aria-pressed="true">Ieslēgta</button>
+      <button type="button" data-mo="off" aria-pressed="false">Izslēgta</button>
+    </div>
+  </div>
+  <button type="button" class="a11y__reset" id="a11yReset">Atjaunot noklusējumu</button>
+</div>
+
+<main id="main">
+<a id="top"></a>
+
+<!-- ═══ HERO ═══════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <span class="eyebrow" data-rv>Allažu pagasts · Siguldas novads</span>
+        <h1 data-rv>Pagātne, kas iedvesmo.<em>Nākotne, kas vieno.</em></h1>
+        <p class="lead" data-rv>Biedrība „Allaži Vieno!“ un Allažu pagasta iedzīvotāju padome strādā ar vienu domu: lai Allažos ir sakopta vide, dzīva kultūra un iedzīvotāji, kuru balss tiešām maina lēmumus.</p>
+        <div class="hero__cta" data-rv>
+          <a class="btn btn--pri" href="#iesaisties">Iesaisties pagasta darbā
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn--gh" href="#simtgade">Simtgades programma</a>
+        </div>
+      </div>
+
+      <div data-rv>
+        <!-- Trīs 1926. gadā celtās ēkas: baznīca, tautas nams, pamatskola.
+             Misiņa līnija apakšā ir tas, kas tās savieno — arī nosaukumā. -->
+        <svg class="art" viewBox="0 0 620 430" role="img" aria-label="Zīmējums: Allažu ainavas kontūrlīnijas un trīs 1926. gadā celtās ēkas — baznīca, tautas nams un pamatskola — ko savieno viena līnija.">
+          <g class="art__contours" aria-hidden="true">
+            <path d="M-10 372 C 110 352, 200 392, 300 366 S 500 336, 630 358"/>
+            <path d="M-10 392 C 120 374, 210 410, 305 386 S 505 358, 630 378"/>
+            <path d="M-10 412 C 130 396, 220 428, 310 406 S 510 380, 630 398"/>
+            <path d="M-10 258 C 90 236, 170 268, 250 250" />
+            <path d="M370 244 C 450 226, 530 258, 630 238" />
+          </g>
+
+          <!-- baznīca -->
+          <g>
+            <path class="art__b--i" d="M84 340 V262 h58 v78 z"/>
+            <path class="art__b--i" d="M78 262 L113 232 L148 262 z"/>
+            <path class="art__b" d="M99 240 V150 h28 v90 z"/>
+            <path class="art__b" d="M93 150 L113 116 L133 150 z"/>
+            <path class="art__b" d="M110 116 V96 h6 v20 z"/>
+            <path class="art__b" d="M104 105 h18 v5 h-18 z"/>
+            <rect class="art__b--i" x="107" y="168" width="12" height="16" rx="6"/>
+            <rect class="art__b" x="99" y="288" width="12" height="22" rx="6"/>
+            <rect class="art__b" x="117" y="288" width="12" height="22" rx="6"/>
+          </g>
+
+          <!-- tautas nams -->
+          <g>
+            <path class="art__b" d="M232 340 V268 h124 v72 z"/>
+            <path class="art__b--i" d="M224 268 L294 226 L364 268 z"/>
+            <rect class="art__b--i" x="248" y="292" width="14" height="48"/>
+            <rect class="art__b--i" x="276" y="292" width="14" height="48"/>
+            <rect class="art__b--i" x="304" y="292" width="14" height="48"/>
+            <rect class="art__b--i" x="332" y="292" width="14" height="48"/>
+            <rect class="art__b" x="286" y="246" width="16" height="16" rx="8"/>
+          </g>
+
+          <!-- pamatskola -->
+          <g>
+            <path class="art__b--i" d="M438 340 V250 h124 v90 z"/>
+            <path class="art__b" d="M430 250 L500 214 L570 250 z"/>
+            <rect class="art__b" x="452" y="266" width="17" height="20"/>
+            <rect class="art__b" x="482" y="266" width="17" height="20"/>
+            <rect class="art__b" x="512" y="266" width="17" height="20"/>
+            <rect class="art__b" x="542" y="266" width="12" height="20"/>
+            <rect class="art__b" x="452" y="300" width="17" height="20"/>
+            <rect class="art__b" x="482" y="300" width="17" height="20"/>
+            <rect class="art__b" x="512" y="300" width="17" height="20"/>
+            <rect class="art__b" x="542" y="300" width="12" height="20"/>
+          </g>
+
+          <!-- savienojošā līnija -->
+          <path class="art__thread" id="thread" d="M8 340 H612"/>
+          <circle class="art__dot" cx="113" cy="340" r="6"/>
+          <circle class="art__dot" cx="294" cy="340" r="6"/>
+          <circle class="art__dot" cx="500" cy="340" r="6"/>
+
+          <text class="art__yr" x="8" y="52">1926</text>
+          <text class="art__cap" x="8" y="76">Baznīca · Tautas nams · Pamatskola</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="stats" data-rv>
+      <div class="stat"><b>1926</b><span>Vienā gadā uzceltas trīs Allažu ēkas, kas stāv joprojām</span></div>
+      <div class="stat"><b>100</b><span>Gadu jubileja, ko svinam visu 2026. gadu</span></div>
+      <div class="stat"><b>5</b><span>Brīvprātīgi iedzīvotāju padomes locekļi</span></div>
+      <div class="stat"><b>4 041 €</b><span>Saziedoti Allažu pamatskolas telpai nepilnā mēnesī</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PAR MUMS ═══════════════════════════════════════════ -->
+<section id="par-mums">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Kas mēs esam</span>
+      <h2 data-rv>Divas komandas, viens pagasts</h2>
+      <p class="lead" data-rv>Allažos darbojas biedrība un iedzīvotāju padome. Tās nav viens un tas pats, un tas ir svarīgi zināt, kad Tu meklē, pie kā vērsties.</p>
+    </div>
+
+    <div class="who">
+      <article class="who__c" data-rv>
+        <span class="eyebrow">Biedrība</span>
+        <h3>Biedrība „Allaži Vieno!“</h3>
+        <p>Biedrība piesaista finansējumu un īsteno projektus — kultūru, dabas takas, kultūrvēstures objektu saglabāšanu un iedzīvotāju iniciatīvas. Tai ir konts, tā var slēgt līgumus un pieteikties atbalstam gan pašvaldībā, gan lielākos konkursos.</p>
+        <ul class="who__meta">
+          <li><b>Dibināta</b> 28.05.2024.</li>
+          <li><b>Reģistrācijas nr.</b> 40008337004</li>
+          <li><b>Juridiskā adrese</b> „Raskalns“, Allažu pagasts, Siguldas novads, LV-2154</li>
+        </ul>
+      </article>
+
+      <article class="who__c who__c--p" data-rv>
+        <span class="eyebrow eyebrow--moss">Padome</span>
+        <h3>Allažu pagasta iedzīvotāju padome</h3>
+        <p>Padome ir brīvprātīga, iedzīvotāju ievēlēta pārstāvniecība. Tā runā ar Siguldas novada pašvaldību iedzīvotāju vārdā: par ceļiem, budžetu, drošību un pagasta attīstības jautājumiem. Padomes sēdes ir atklātas — nākt drīkst ikviens.</p>
+        <ul class="who__meta">
+          <li><b>Sastāvs</b> 5 padomes locekļi</li>
+          <li><b>Sēdes</b> Atklātas, VPVKAC telpās, Birzes ielā 4</li>
+          <li><b>E-pasts</b> allazu.padome@sigulda.lv</li>
+        </ul>
+      </article>
+    </div>
+
+    <p class="who__note" data-rv>Praksē abas strādā kopā. Padome saklausa, kas pagastā vajadzīgs, biedrība to noformē projektā un atrod naudu. Tā tapa gan Gravas taka, gan atjaunotā pagarinātās grupas telpa Allažu pamatskolā.</p>
+  </div>
+</section>
+
+<!-- ═══ MĒRĶI ══════════════════════════════════════════════ -->
+<section id="merki" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Biedrības mērķi</span>
+      <h2 data-rv>Ko esam apņēmušies darīt</h2>
+    </div>
+
+    <div class="goals" data-rv>
+      <div class="goal"><i>01</i><b>Attīstība</b><span>Veicināt Allažu pagasta ilgtspējīgu un līdzsvarotu attīstību.</span></div>
+      <div class="goal"><i>02</i><b>Pilsoniskā sabiedrība</b><span>Sekmēt vietējo attīstības grupu rašanos un aktīvu sadarbību Allažos un visā Siguldas novadā.</span></div>
+      <div class="goal"><i>03</i><b>Sadarbība</b><span>Strādāt kopā ar pašvaldību, valsti, uzņēmumiem un citām biedrībām Latvijā un ārpus tās.</span></div>
+      <div class="goal"><i>04</i><b>Resursi</b><span>Piesaistīt finansējumu, materiālus un zināšanas pagasta iecerēm.</span></div>
+      <div class="goal"><i>05</i><b>Pieejama vide</b><span>Iesaistīt kopienā visas sabiedrības grupas, arī cilvēkus ar īpašām vajadzībām, un rūpēties par drošu vidi ikvienam.</span></div>
+      <div class="goal"><i>06</i><b>Kultūrvēsture</b><span>Saglabāt un uzturēt vides un kultūrvēsturiskos objektus.</span></div>
+      <div class="goal"><i>07</i><b>Tūrisms</b><span>Attīstīt un popularizēt Allažus kā tūrisma galamērķi.</span></div>
+      <div class="goal"><i>08</i><b>Izglītība un darbs</b><span>Rīkot mūžizglītības pasākumus un īstenot nodarbinātības projektus kopā ar NVA un pašvaldību.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SIMTGADE ═══════════════════════════════════════════ -->
+<section id="simtgade" class="cent">
+  <span class="cent__anno" aria-hidden="true">1926</span>
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Anno 1926 — 2026</span>
+      <h2 data-rv>Allažiem simtgade</h2>
+      <p class="lead" data-rv>1926. gadā Allažos vienā gadā uzcēla trīs ēkas, ap kurām pagasts dzīvo vēl šodien: evaņģēliski luterisko baznīcu, tautas namu un pamatskolu. 2026. gads paiet to simtgades zīmē — ar programmu visa gada garumā.</p>
+    </div>
+
+    <div class="tl">
+      <article class="tl__c" data-rv>
+        <div class="tl__yr">1926</div>
+        <h3>Trīs ēkas, viens gads</h3>
+        <ul>
+          <li>Allažu evaņģēliski luteriskā baznīca</li>
+          <li>Allažu tautas nams</li>
+          <li>Allažu pamatskola</li>
+          <li>Allaži ir arī tēlnieka Teodora Zaļkalna dzimtā puse</li>
+        </ul>
+      </article>
+
+      <article class="tl__c" data-rv>
+        <div class="tl__yr">2025</div>
+        <h3>Gads, kas visu sakustināja</h3>
+        <ul>
+          <li>Pirmo reizi notika festivāls „ALLAS!LLE“ — koncertēja čellu trio „Melo M“, bija jauniešu diena un zaļumballe</li>
+          <li>Dibināta vietējās attīstības biedrība „Allaži Vieno!“</li>
+          <li>Izveidota pagasta mājaslapa</li>
+          <li>Lielajā Talkā sakopts Allažmuižas parks, centra kūtiņas un baznīcas apkārtne</li>
+        </ul>
+      </article>
+
+      <article class="tl__c" data-rv>
+        <div class="tl__yr">2026</div>
+        <h3>Simtgades programma</h3>
+        <ul>
+          <li>„Ķimelīša“ koncerts aprīlī</li>
+          <li>Absolventu salidojums un mācībspēku godināšana</li>
+          <li>Sporta svētki absolventiem un iedzīvotājiem</li>
+          <li>Lielais godināšanas koncerts augustā, festivāla „ALLAS!LLE“ ietvaros</li>
+          <li>Radošās meistarklases un viktorīnas</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROJEKTI ═══════════════════════════════════════════ -->
+<section id="projekti">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Padarītais</span>
+      <h2 data-rv>Projekti, kas jau ir notikuši</h2>
+      <p class="lead" data-rv>Neviens no tiem nav uztaisīts vienatnē. Katram ir ziedotāji, talcinieki vai atbalstītāji ar vārdu.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--done">Noslēdzies</span>
+        <h3>„Pēc stundām — kā mājās!“</h3>
+        <p>Labdarības projekts Allažu pamatskolas pagarinātās grupas telpai. Ziedošanas kampaņa noslēdzās ar mērķa summu, un telpa bērniem tika atvērta 4. februārī.</p>
+        <ul class="card__facts">
+          <li><span>Saziedots</span><b>4 041 €</b></li>
+          <li><span>Kampaņa</span><b>12.11.—05.12.2025.</b></li>
+          <li><span>Ziedotāji</span><b>27 privātpersonas, 3 uzņēmumi</b></li>
+          <li><span>Pašvaldība</span><b>Nodrošināja mēbeles</b></li>
+        </ul>
+      </article>
+
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--go">Turpinās</span>
+        <h3>Zili-zaļais koridors un Gravas taka</h3>
+        <p>Dabas tūrisma maršruts Allažos. Gravas taka ir nozīmīgs posms „Zili-zaļajā koridorā“ — taka veidota tā, lai cilvēki tiktu pie dabas, bet pati daba paliktu neskarta.</p>
+        <ul class="card__facts">
+          <li><span>Vada</span><b>Vineta Sārtaputna</b></li>
+          <li><span>Veids</span><b>Dabas tūrisma maršruts</b></li>
+        </ul>
+      </article>
+
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--yr">Simtgadei</span>
+        <h3>„Zaļkalns. Forma. Ainava.“</h3>
+        <p>Tēlniecības mākslas plenērs, kurā jauno mākslinieku komanda radīja četrus jaunus vides objektus. Tie sasaista tēlnieka Teodora Zaļkalna mantojumu ar Allažu ainavu. Dāvana Allažu tautas namam simtajā jubilejā.</p>
+        <ul class="card__facts">
+          <li><span>Jauni objekti</span><b>4</b></li>
+          <li><span>Kopā ar</span><b>Siguldas novada pašvaldību</b></li>
+        </ul>
+      </article>
+
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--done">Katru gadu</span>
+        <h3>Lielā Talka</h3>
+        <p>Pagasts sanāk kopā un sakopj to, kas ir visiem. Pēdējā talkā tika sakopts Allažmuižas parks, Allažu centra kūtiņas un baznīcas apkārtne.</p>
+        <ul class="card__facts">
+          <li><span>Sakoptās vietas</span><b>3</b></li>
+          <li><span>Kas var nākt</span><b>Ikviens</b></li>
+        </ul>
+      </article>
+
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--go">Jauna tradīcija</span>
+        <h3>Festivāls „ALLAS!LLE“</h3>
+        <p>Allažu vasaras notikums ar devīzi „Pagātne, kas iedvesmo. Nākotne, kas vieno!“. Pirmajā reizē koncertēja čellu trio „Melo M“, notika jauniešu diena un zaļumballe. 2026. gadā festivāls uzņem simtgades lielo godināšanas koncertu.</p>
+        <ul class="card__facts">
+          <li><span>Pirmo reizi</span><b>2025. gadā</b></li>
+          <li><span>Nākamais</span><b>2026. gada augustā</b></li>
+        </ul>
+      </article>
+
+      <article class="card" data-rv>
+        <span class="card__tag card__tag--go">Ik gadu</span>
+        <h3>Līdzdalības budžets</h3>
+        <p>Iedzīvotāji paši iesniedz idejas, ko pagastā uzlabot, un padome tās izskata un izvērtē. Tas ir tiešākais veids, kā ietekmēt, kur aiziet nauda.</p>
+        <ul class="card__facts">
+          <li><span>Kas var pieteikt</span><b>Ikviens iedzīvotājs</b></li>
+          <li><span>Izskata</span><b>Iedzīvotāju padome</b></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PADOME ═════════════════════════════════════════════ -->
+<section id="padome" style="background:var(--paper-3);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Iedzīvotāju padome</span>
+      <h2 data-rv>Pieci cilvēki, kas Tevi pārstāv</h2>
+      <p class="lead" data-rv>Mūsu mērķis ir pārstāvēt iedzīvotāju intereses un uzturēt ciešu saziņu ar Siguldas novada pašvaldību. Vīzija ir vienkārša: Allažu pagasts kā aktīva kopiena, kurā vietējie ir pilnvērtīgi lēmumu pieņēmēji un kurā pašvaldības darbs ir caurskatāms.</p>
+    </div>
+
+    <div class="council">
+      <div data-rv>
+        <ul class="people">
+          <li><b>Ilmārs Pūce</b><span>Priekšsēdētājs</span></li>
+          <li><b>Vineta Sārtaputna</b><span>Priekšsēdētāja vietniece</span></li>
+          <li><b>Rudīte Vijupe</b><span>Sekretāre</span></li>
+          <li><b>Zane Bērze</b><span>Padomes locekle</span></li>
+          <li><b>Jolanta Kursiša</b><span>Padomes locekle</span></li>
+        </ul>
+      </div>
+
+      <aside class="panel" data-rv>
+        <span class="eyebrow">Nākamā atklātā sēde</span>
+        <h3>Nāc un runā līdzi</h3>
+        <div class="panel__when">
+          <div><b>Kad</b><span>Datumu paziņosim šeit un WhatsApp grupā</span></div>
+          <div><b>Kur</b><span>VPVKAC telpās, Birzes ielā 4, Allažos</span></div>
+          <div><b>Kam</b><span>Ikvienam pagasta iedzīvotājam</span></div>
+        </div>
+        <p style="font-size:.9rem;color:var(--mute);margin-top:1.1rem">Sēdēs parasti skatām:</p>
+        <ul>
+          <li><b>Līdzdalības budžeta projektus</b> — Allažu pagasta pieteikumu izskatīšana un izvērtēšana.</li>
+          <li><b>Gada aktualitātes</b> — plānotos darbus, pasākumus un svarīgākos jautājumus pagastā.</li>
+          <li><b>Iedzīvotāju jautājumus</b> — ierosinājumus un diskusijas ar padomes locekļiem.</li>
+        </ul>
+        <a class="btn btn--pri btn--wide" href="mailto:allazu.padome@sigulda.lv?subject=Jaut%C4%81jums%20Alla%C5%BEu%20iedz%C4%ABvot%C4%81ju%20padomei">Uzdot jautājumu padomei</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRIORITĀTES ════════════════════════════════════════ -->
+<section id="prioritates">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Vide, infrastruktūra un drošība</span>
+      <h2 data-rv>Pie kā strādājam tālāk</h2>
+      <p class="lead" data-rv>Šie ir jautājumi, ko padome virza pašvaldībā. Ja kaut kas šajā sarakstā Tev šķiet nepareizā secībā, saki to sēdē.</p>
+    </div>
+
+    <div class="tiles" data-rv>
+      <div class="tile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 L9 4M21 20 L15 4M12 6v3M12 12v3M12 18v2"/></svg>
+        <b>Ceļi un ielas</b><span>Grants ceļu seguma atjaunošana un pretputekļu apstrāde. Prioritāte — Birzes ielas 4 stāvlaukums un ciema ielas.</span>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.4 6 10.4A6 6 0 0 1 6 13.4C6 9.4 12 3 12 3z"/><path d="M9.5 14.2a2.6 2.6 0 0 0 5 0"/></svg>
+        <b>Ūdenssaimniecība</b><span>Notekūdeņu attīrīšanas stacijas rekonstrukcija, lai uzlabotu vides kvalitāti pagastā.</span>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg>
+        <b>Drošība</b><span>Novērošanas kameru uzstādīšana sabiedriskās kārtības un drošības veicināšanai.</span>
+      </div>
+      <div class="tile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-5h4v5"/></svg>
+        <b>Jauniešu telpa</b><span>Funkcionējošas telpas izveide jauniešu pašorganizācijai un pašu iniciatīvām.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ IESAISTIES ═════════════════════════════════════════ -->
+<section id="iesaisties" class="join">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Iesaisties</span>
+      <h2 data-rv>Tavs viedoklis ir svarīgs</h2>
+      <p class="lead" data-rv>Nav jābūt ne biedram, ne padomes loceklim, lai kaut ko mainītu. Pietiek atnākt uz sēdi vai uzrakstīt.</p>
+    </div>
+
+    <div class="join__grid">
+      <div class="join__c" data-rv>
+        <b>Pievienojies darba grupai</b>
+        <p>Darbs notiek trijās grupās. Izvēlies to, kas Tev tuvāka, un raksti padomei.</p>
+        <div class="groups"><span>Vide</span><span>Kultūra</span><span>Sabiedrība</span></div>
+      </div>
+      <div class="join__c" data-rv>
+        <b>Nāc uz padomes sēdi</b>
+        <p>Sēdes ir atklātas. Tā ir iespēja klātienē satikt savus pārstāvjus, uzdot jautājumu un ietekmēt budžeta izlietojumu.</p>
+      </div>
+      <div class="join__c" data-rv>
+        <b>Seko WhatsApp grupai</b>
+        <p>Grupā „Allaži vieno“ ātrāk par visu parādās sēžu datumi, talku laiki un pasākumu ziņas.</p>
+      </div>
+      <div class="join__c" data-rv>
+        <b>Kļūsti par biedru</b>
+        <p>Biedrībā vietas pietiek. Uzraksti, ko Tu proti un ko gribētu darīt, — atradīsim, kur Tavas rokas noder visvairāk.</p>
+      </div>
+    </div>
+
+    <div class="give" data-rv>
+      <div>
+        <span class="eyebrow eyebrow--brass">Atbalsti</span>
+        <h3>Ziedojums aiziet uz konkrētu lietu</h3>
+        <p>Skolas telpai savācām 4 041 € nepilnā mēnesī, un telpa tiešām tapa. Ja gribi atbalstīt nākamo ieceri, pārskaitījumā norādi, kam tas domāts, vai vispirms uzraksti mums.</p>
+        <a class="btn btn--gh" href="mailto:allazu.padome@sigulda.lv?subject=Grib%C4%93tu%20atbalst%C4%ABt" style="margin-top:1.2rem">Uzraksti par ziedojumu</a>
+      </div>
+      <div class="give__box">
+        <div><b>Saņēmējs</b><code>Biedrība „Allaži Vieno!“</code></div>
+        <div><b>Reģistrācijas nr.</b><code>40008337004</code></div>
+        <div><b>Norēķinu konts</b><code>LV20RIKO0002930373722</code></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PALDIES ════════════════════════════════════════════ -->
+<section id="paldies">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Paldies</span>
+      <h2 data-rv>Bez viņiem nekas nebūtu noticis</h2>
+      <p class="lead" data-rv>Skolas telpas projektā ziedoja 27 privātpersonas un trīs uzņēmumi. Īpašs paldies Želvju ģimenei, kas ziedoja gandrīz trešdaļu no visas summas.</p>
+    </div>
+    <div class="thanks" data-rv>
+      <span><b>Želvju ģimene</b></span>
+      <span>SIA <b>„Kastaņnams“</b></span>
+      <span>SIA <b>„Maijas Pūces doktorāts“</b></span>
+      <span>AS <b>„Siguldas Būvmeistars“</b></span>
+      <span><b>Siguldas novada pašvaldība</b></span>
+      <span>Allažu <b>evaņģēliski luteriskā baznīca</b></span>
+      <span><b>27 privātpersonas</b>, kas ziedoja skolas telpai</span>
+      <span>Visi <b>talcinieki</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ KONTAKTI ═══════════════════════════════════════════ -->
+<section id="kontakti" style="background:var(--paper-3);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec__head">
+      <span class="eyebrow" data-rv>Kontakti</span>
+      <h2 data-rv>Sazinies ar mums</h2>
+      <p class="lead" data-rv>Raksti e-pastu vai atrodi mūs WhatsApp grupā. Uz jautājumiem atbild padomes sekretāre.</p>
+    </div>
+
+    <div class="contact">
+      <ul class="cinfo" data-rv>
+        <li><b>E-pasts</b><span><a href="mailto:allazu.padome@sigulda.lv">allazu.padome@sigulda.lv</a></span></li>
+        <li><b>WhatsApp</b><span>Grupa „Allaži vieno“</span></li>
+        <li><b>Sēžu vieta</b><span>VPVKAC telpas, Birzes iela 4, Allaži</span></li>
+        <li><b>Pašvaldība</b><span>Siguldas novads</span></li>
+      </ul>
+      <ul class="cinfo" data-rv>
+        <li><b>Organizācija</b><span>Biedrība „Allaži Vieno!“</span></li>
+        <li><b>Reģ. nr., datums</b><span>40008337004, 28.05.2024.</span></li>
+        <li><b>Juridiskā adrese</b><span>„Raskalns“, Allažu pagasts, Siguldas novads, LV-2154</span></li>
+        <li><b>Norēķinu konts</b><span>LV20RIKO0002930373722</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <div>
+        <span class="foot__lb">Allažu pagasts · Siguldas novads</span>
+        <h3>Allaži vieno!</h3>
+        <p style="max-width:38ch;font-size:.92rem">Pagātne, kas iedvesmo. Nākotne, kas vieno.</p>
+      </div>
+      <nav class="foot__nav" aria-label="Kājenes izvēlne">
+        <a href="#par-mums">Par mums</a>
+        <a href="#simtgade">Simtgade</a>
+        <a href="#projekti">Projekti</a>
+        <a href="#padome">Padome</a>
+        <a href="#iesaisties">Iesaisties</a>
+        <a href="#kontakti">Kontakti</a>
+      </nav>
+    </div>
+
+    <div class="foot__demo">
+      <b>Šis ir melnraksts.</b> Lapa ir sagatavota kā piedāvājums biedrībai „Allaži Vieno!“ un vēl nav publiska. Saturs ir salikts no biedrības publiskās informācijas — fotogrāfijas, precīzi pasākumu datumi un jaunumu sadaļa vēl jāpapildina ar biedrības materiāliem.
+    </div>
+
+    <div class="foot__bot">
+      <span>© 2026 Biedrība „Allaži Vieno!“ · Reģ. nr. 40008337004</span>
+      <span>Melnrakstu veidoja <a href="https://raststudio.lv" rel="noopener">rast studija</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="module">
+let animate, stagger, inView;
+try {
+  ({ animate, stagger } = await import('https://cdn.jsdelivr.net/npm/animejs@4/+esm'));
+  ({ inView } = await import('https://cdn.jsdelivr.net/npm/motion@12/+esm'));
+  window.__animReady = true;
+} catch (e) {
+  document.documentElement.classList.add('no-anim');
+}
+
+const hasAnim = !!window.__animReady;
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+  || document.documentElement.dataset.motion === 'off';
+const soft = !hasAnim || reduced;
+
+/* ── pieejamība ────────────────────────────────────────── */
+const A11Y_KEY = 'av-a11y';
+const a11yState = (() => {
+  try { return JSON.parse(localStorage.getItem(A11Y_KEY) || '{}'); } catch (e) { return {}; }
+})();
+const saveA11y = () => { try { localStorage.setItem(A11Y_KEY, JSON.stringify(a11yState)); } catch (e) {} };
+
+function applyA11y() {
+  document.documentElement.style.setProperty('--fscale', a11yState.fs || 1);
+  if (a11yState.contrast) document.documentElement.dataset.contrast = a11yState.contrast;
+  else delete document.documentElement.dataset.contrast;
+  if (a11yState.motion) document.documentElement.dataset.motion = a11yState.motion;
+  else delete document.documentElement.dataset.motion;
+  const mark = (sel, attr, val) => document.querySelectorAll(sel + ' button').forEach((b) =>
+    b.setAttribute('aria-pressed', String((b.dataset[attr] || '') === String(val || ''))));
+  mark('#fsRow', 'fs', a11yState.fs || '1');
+  mark('#ctRow', 'ct', a11yState.contrast || '');
+  mark('#moRow', 'mo', a11yState.motion || '');
+  fitNav();
+}
+
+const a11yPanel = document.getElementById('a11y');
+const a11yBtn = document.getElementById('a11yBtn');
+a11yBtn.addEventListener('click', () => {
+  const open = a11yPanel.classList.toggle('open');
+  a11yBtn.setAttribute('aria-expanded', String(open));
+});
+document.addEventListener('click', (e) => {
+  if (!a11yPanel.classList.contains('open')) return;
+  if (a11yPanel.contains(e.target) || a11yBtn.contains(e.target)) return;
+  a11yPanel.classList.remove('open');
+  a11yBtn.setAttribute('aria-expanded', 'false');
+});
+[['#fsRow','fs','fs'],['#ctRow','ct','contrast'],['#moRow','mo','motion']].forEach(([sel, attr, key]) => {
+  document.querySelector(sel).addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    a11yState[key] = b.dataset[attr]; saveA11y(); applyA11y();
+  });
+});
+document.getElementById('a11yReset').addEventListener('click', () => {
+  a11yState.fs = '1'; a11yState.contrast = ''; a11yState.motion = '';
+  saveA11y(); applyA11y();
+});
+
+/* ── izvēlne ───────────────────────────────────────────── */
+const menuBtn = document.getElementById('menuBtn');
+const mobmenu = document.getElementById('mobmenu');
+const closeMenu = () => {
+  mobmenu.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded', 'false');
+};
+menuBtn.addEventListener('click', () => {
+  const open = mobmenu.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+mobmenu.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  if (mobmenu.classList.contains('open')) { closeMenu(); menuBtn.focus(); }
+  if (a11yPanel.classList.contains('open')) {
+    a11yPanel.classList.remove('open');
+    a11yBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
+/* Saites rādām tikai tad, ja tās ietilpst. Mediju vaicājumi neievēro
+   palielinātu html font-size, tāpēc platumu mērām paši. */
+const navEl = document.getElementById('nav');
+const navIn = navEl.querySelector('.nav__in');
+const navLinks = navEl.querySelector('.nav__links');
+function fitNav() {
+  navEl.classList.remove('compact');
+  if (getComputedStyle(navLinks).display === 'none') return;
+  const brand = navEl.querySelector('.brand');
+  const right = navEl.querySelector('.nav__right');
+  const need = brand.offsetWidth + navLinks.scrollWidth + right.offsetWidth + 90;
+  if (need > navIn.clientWidth) navEl.classList.add('compact');
+}
+addEventListener('resize', fitNav);
+
+const onScroll = () => navEl.classList.toggle('scrolled', scrollY > 12);
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+applyA11y();
+
+/* ── parādīšanās ───────────────────────────────────────── */
+const rv = document.querySelectorAll('[data-rv]');
+if (soft) {
+  rv.forEach((el) => { el.style.opacity = 1; el.style.transform = 'none'; });
+} else {
+  /* animate() nāk no anime.js v4 (divi argumenti, ms), inView no Motion. */
+  rv.forEach((el) => { el.style.opacity = 0; el.style.transform = 'translateY(20px)'; });
+  rv.forEach((el) => {
+    inView(el, () => {
+      animate(el, { opacity: [0, 1], translateY: [20, 0], duration: 750, ease: 'outCubic' });
+    }, { amount: 0.12 });
+  });
+
+  /* hero zīmējums: misiņa līnija ievelkas, tad uzsēžas trīs punkti */
+  const thread = document.getElementById('thread');
+  if (thread) {
+    const len = thread.getTotalLength();
+    thread.style.strokeDasharray = len;
+    thread.style.strokeDashoffset = len;
+    animate(thread, { strokeDashoffset: [len, 0], duration: 1500, delay: 500, ease: 'inOutQuad' });
+  }
+  const dots = document.querySelectorAll('.art__dot');
+  if (dots.length) {
+    dots.forEach((d) => { d.setAttribute('r', 0); });
+    animate(dots, { r: [0, 6], duration: 520, delay: stagger(160, { start: 1150 }), ease: 'outBack' });
+  }
+}
+</script>
+
+</body>
+</html>
